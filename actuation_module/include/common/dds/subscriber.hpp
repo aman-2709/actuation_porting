@@ -70,8 +70,11 @@ public:
         static void* msg_ptr = nullptr;
         dds_sample_info_t info;
 
+        log_info("about to take message\n");
+
         count = dds_take(m_reader_entity, &msg_ptr, &info, 1, 1);
         if (count == 0) {
+            log_info("no message received (count == 0)\n");
             return;
         }
         if (count < 0) {

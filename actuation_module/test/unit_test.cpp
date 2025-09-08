@@ -224,6 +224,10 @@ int main() {
     log_info("=== Starting Node Test Suite ===\n");
     log_info("Waiting for Network interface to be ready\n");
     sleep(5);
+        
+    // while (1){
+    //     sleep(1);
+    // }
 
     // Setting time using SNTP
     if (Clock::init_clock_via_sntp() < 0) {
@@ -234,7 +238,7 @@ int main() {
     }
 
     Node node("test_node", node_stack, STACK_SIZE);
-    
+
     test_parameters(node);
     test_timer_operations(node);
     test_thread_safety(node);
@@ -242,5 +246,9 @@ int main() {
     test_clock_utils();
 
     log_info("\n=== All Tests Passed ===\n");
+
+    while (1){
+        sleep(1);
+    }
     exit(0);
 }
