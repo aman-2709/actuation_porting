@@ -71,4 +71,6 @@ graph TD
 
 ## Getting Started
 
-Go to the [documentation](https://oguzkaganozt.github.io/actuation_porting/) for details.
+📚 **Quick Start**: See the [Quickstart Guide](quickstart-guide.md) for step-by-step setup, build, and deployment instructions.
+
+📖 **Full Documentation**: Go to the [documentation](https://oguzkaganozt.github.io/actuation_porting/) for complete details.
